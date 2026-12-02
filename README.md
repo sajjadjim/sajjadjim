@@ -57,9 +57,6 @@
    </p>
 </p> 
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/galaxy?username=sajjadjim&theme=midnight&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F120739140%3Fu%3D8061e75130c79bad2c2168d45906b34e054cd947%26v%3D4" alt="sajjadjim galaxy visual" />
-</p>
 
 <div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=sajjadjim&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
 
